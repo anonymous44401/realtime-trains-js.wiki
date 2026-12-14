@@ -33,16 +33,9 @@ Here's what you can explore in this wiki:
 >
 > Do not attempt to use any of the new features in stable versions of `realtime-trains-js`!
 
-### Latest Wiki Updates `VERSION 2027.1.0 [BETA]` (#W043)
+### Latest Wiki Updates `VERSION 2027.1.0 [BETA]` (#W002)
 
-- Added draft release notes for Version 2027.2.2
-- Minor changes to wording across the wiki
-- Moved release notes into 3 pages for 2025, 2026 and beta releases
-- Updated documentation to reflect changes in this update
-  - Complexity changes
-  - Error changes
-  - Example code
-  - `lookup` documentation
+- None
 
 ### How to Contribute
 
