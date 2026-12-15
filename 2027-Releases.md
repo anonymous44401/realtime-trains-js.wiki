@@ -1,4 +1,4 @@
-[Back to all releases](https://github.com/anonymous44401/realtime-trains-py/wiki/Release-Notes)
+[Back to all releases](https://github.com/anonymous44401/realtime-trains-js/wiki/Release-Notes)
 
 # Release Notes 2027
 
