@@ -3,19 +3,20 @@
 Welcome to the official wiki for **`realtime-trains-js`**, a JavaScript API wrapper for accessing and working with the Realtime Trains API! Whether you're a developer, data analyst, or train enthusiast, this wiki has everything you need to get started and make the most of `realtime-trains-js`.
 
 ---
+
 # This Wiki is in beta at the moment!
 
-Please bear with me while I set up the wiki ready for the full release of `realtime-trains-js`, in January 2027. Everything on the wiki in its current state is in testing, so bugs are likely to be present. 
+Please bear with me while I set up the wiki ready for the full release of `realtime-trains-js`, in January 2027. Everything on the wiki in its current state is in testing, so bugs are likely to be present.
 
 If you're looking to test our pre-releases, please make sure you report any bugs as soon as possible.
 
-### About this Wiki
+## About this Wiki
 
 This wiki is updated with the latest information and guides whenever a [new release](https://github.com/anonymous44401/realtime-trains-js/releases) of `realtime-trains-js` is published. It serves as the central hub for all documentation, ensuring you have access to accurate and up-to-date resources.
 
 ---
 
-### What You'll Find Here
+## What You'll Find Here
 
 Here's what you can explore in this wiki:
 
@@ -38,15 +39,16 @@ Here's what you can explore in this wiki:
 >
 > Do not attempt to use any of the new features in stable versions of `realtime-trains-js`!
 
-### Latest Wiki Updates `VERSION 2027.1.0 [BETA]` (#W004)
+## Latest Wiki Updates `VERSION 2027.1.0 [BETA]` (#W005)
 
 - Added `getDepartures()` documentation
+- Updated heading levels
 
 ### How to Contribute
 
 This wiki thrives on community collaboration! If you spot an issue, have suggestions, or want to contribute examples or tutorials, feel free to submit a [pull request](https://github.com/anonymous44401/realtime-trains-js/pulls) or [open an issue](https://github.com/anonymous44401/realtime-trains-js/issues) on our [repository](https://github.com/anonymous44401/realtime-trains-js).
 
-### Other Projects
+## Other Projects
 
 - Check out [`realtime-trains-js`](https://github.com/anonymous44401/realtime-trains-js)
 - Check out [`realtime-trains-py`](https://github.com/anonymous44401/realtime-trains-py)
