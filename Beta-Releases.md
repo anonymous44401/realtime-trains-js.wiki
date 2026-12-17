@@ -10,7 +10,7 @@ Check out the [roadmap](https://github.com/anonymous44401/realtime-trains-js/wik
 
 ---
 
-# Version 2027.1.0 
+# Version 2027.1.0
 
 ## DRAFT Release Notes
 
@@ -56,8 +56,8 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-js
 
 ### Fixes:
 
-- Fixes since 2027.1.0b1
-  - Fixed an issue causing duplicate requests to be sent to the API 
+- Fixes since 2027.1.0b2
+  - None
 
 ### Awaiting Allocation:
 
@@ -77,7 +77,7 @@ Here we'll show where code implementation have changed and how to work around ch
 `rtt.VERSION` can be used to get the current version of `realtime-trains-js`, which you can use when reporting issues or asking for help.
 
 ```js
-import { RealtimeTrainsJs } from "lib/index.js"; 
+import { RealtimeTrainsJs } from "lib/index.js";
 
 const rtt = RealtimeTrainsjs("<YOUR_TOKEN>");
 

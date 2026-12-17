@@ -33,15 +33,17 @@ Here's what you can explore in this wiki:
 
 > [!WARNING]
 >
-> The wiki gets updated changes in beta versions, however none of these changes are in a stable version yet. New changes are clearly marked with `[BETA]`.
+> The wiki gets updated with changes in beta versions, however none of these changes are in a stable version yet. New changes are clearly marked with `[BETA]`.
 >
 > The draft release notes for the next version will be available, however the release notes are **not** final and will be changed regularly.
 >
 > Do not attempt to use any of the new features in stable versions of `realtime-trains-js`!
 
-## Latest Wiki Updates `VERSION 2027.1.0 [BETA]` (#W005)
+## Latest Wiki Updates `VERSION 2027.1.0 [BETA]` (#W006)
 
 - Added `getDepartures()` documentation
+- Added `getService()` documentation
+- Added `lookup()` documentation
 - Updated heading levels
 
 ### How to Contribute
