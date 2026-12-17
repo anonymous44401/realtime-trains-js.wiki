@@ -2,7 +2,7 @@ All of our data is kindly provided by [Realtime Trains](https://www.realtimetrai
 
 ### Correct at `VERSION 2027.1.0 [BETA]`
 
-### Wiki version: #W006 | 17/12/2026
+### Wiki version: #W007 | 17/12/2026
 
 > Small parts of this wiki has been written with the assistance of Artificial Intelligence.
 

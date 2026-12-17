@@ -39,11 +39,12 @@ Here's what you can explore in this wiki:
 >
 > Do not attempt to use any of the new features in stable versions of `realtime-trains-js`!
 
-## Latest Wiki Updates `VERSION 2027.1.0 [BETA]` (#W006)
+## Latest Wiki Updates `VERSION 2027.1.0 [BETA]` (#W007)
 
 - Added `getDepartures()` documentation
 - Added `getService()` documentation
 - Added `lookup()` documentation
+- Added error documentation
 - Updated heading levels
 
 ### How to Contribute
