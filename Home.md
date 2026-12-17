@@ -1,8 +1,13 @@
-# `realtime-trains-js` Official Wiki
+# `realtime-trains-js` Official Wiki [BETA]
 
 Welcome to the official wiki for **`realtime-trains-js`**, a JavaScript API wrapper for accessing and working with the Realtime Trains API! Whether you're a developer, data analyst, or train enthusiast, this wiki has everything you need to get started and make the most of `realtime-trains-js`.
 
 ---
+# This Wiki is in beta at the moment!
+
+Please bear with me while I set up the wiki ready for the full release of `realtime-trains-js`, in January 2027. Everything on the wiki in its current state is in testing, so bugs are likely to be present. 
+
+If you're looking to test our pre-releases, please make sure you report any bugs as soon as possible.
 
 ### About this Wiki
 
@@ -33,9 +38,9 @@ Here's what you can explore in this wiki:
 >
 > Do not attempt to use any of the new features in stable versions of `realtime-trains-js`!
 
-### Latest Wiki Updates `VERSION 2027.1.0 [BETA]` (#W003)
+### Latest Wiki Updates `VERSION 2027.1.0 [BETA]` (#W004)
 
-- Initial Wiki setup
+- Added `getDepartures()` documentation
 
 ### How to Contribute
 
@@ -45,4 +50,3 @@ This wiki thrives on community collaboration! If you spot an issue, have suggest
 
 - Check out [`realtime-trains-js`](https://github.com/anonymous44401/realtime-trains-js)
 - Check out [`realtime-trains-py`](https://github.com/anonymous44401/realtime-trains-py)
-<!-- - Check out [realtime-trains-rs](https://github.com/anonymous44401/link-soon) -->

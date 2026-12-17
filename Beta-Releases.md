@@ -31,10 +31,13 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-js
   - None
 
 - Error Handling
-  - None
+  - Added custom errors
 
 - Performance Improvements
   - None
+
+- Testing
+  - Added automated tests
 
 - Refactoring
   - None
@@ -45,7 +48,7 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-js
 
 ### Other Changes:
 
-- None
+- Updated the contributing guidelines
 
 ## Bugs
 
@@ -53,7 +56,8 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-js
 
 ### Fixes:
 
-- None
+- Fixes since 2027.1.0b1
+  - Fixed an issue causing duplicate requests to be sent to the API 
 
 ### Awaiting Allocation:
 
@@ -61,11 +65,8 @@ Check out the [source code](https://github.com/anonymous44401/realtime-trains-js
 
 ## Other associated releases
 
-<!-- - [Version 2027.2.2](https://github.com/anonymous44401/realtime-trains-js/releases/tag/v2027.2.2) -->
-<!-- - [Version 2027.2.2 [RELEASE CANDIDATE 1]](https://github.com/anonymous44401/realtime-trains-js/releases/tag/v2027.2.2-rc.1) -->
-
-- [Version 2027.2.2 [BETA 2]](https://github.com/anonymous44401/realtime-trains-js/releases/tag/v2027.2.2-beta.2)
-- [Version 2027.2.2 [BETA 1]](https://github.com/anonymous44401/realtime-trains-js/releases/tag/v2027.2.2-beta.1)
+- [Version 2027.1.0 [BETA 2]](https://github.com/anonymous44401/realtime-trains-js/releases/tag/v2027.1.0-beta.2)
+- [Version 2027.1.0 [BETA 1]](https://github.com/anonymous44401/realtime-trains-js/releases/tag/v2027.1.0-beta.1)
 
 ## Changes to Code
 
@@ -73,14 +74,14 @@ Here we'll show where code implementation have changed and how to work around ch
 
 ## Beta Versions
 
-`rtt._VERSION` can be used to get the current version of `realtime-trains-js`, which you can use when reporting issues or asking for help.
+`rtt.VERSION` can be used to get the current version of `realtime-trains-js`, which you can use when reporting issues or asking for help.
 
 ```js
 import { RealtimeTrainsJs } from "lib/index.js"; 
 
 const rtt = RealtimeTrainsjs("<YOUR_TOKEN>");
 
-console.log(rtt._VERSION);
+console.log(rtt.VERSION);
 ```
 
 Example version and breakdown of Beta build numbers
